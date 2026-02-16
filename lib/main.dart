@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:linsha/pages/home_page.dart';
+import 'package:linsha/screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
